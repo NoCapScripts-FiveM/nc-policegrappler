@@ -137,3 +137,10 @@ nc-policegrappler/
 - **"Framework could not be loaded" in the server console:** start the framework before this resource, or set `Cfg.Framework` manually.
 - **No access although the job is correct:** check that the job name matches `Cfg.Jobs` exactly (case-sensitive).
 - **Notifications missing:** set `Cfg.Notify = 'ox'` to use ox_lib instead.
+
+
+
+## ISSUES
+
+
+- [LEAVE ISSUE](https://github.com/NoCapScripts-FiveM/nc-policegrappler/issues)

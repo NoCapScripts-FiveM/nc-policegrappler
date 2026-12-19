@@ -137,3 +137,9 @@ nc-policegrappler/
 - **Serveri konsoolis "Frameworki ei saanud laadida":** käivita framework enne seda resurssi või sea `Cfg.Framework` käsitsi.
 - **Ligipääsu pole, kuigi töö on õige:** kontrolli, et töö nimi ühtib täpselt `Cfg.Jobs` väärtusega (tõstutundlik).
 - **Teavitused puuduvad:** sea `Cfg.Notify = 'ox'`, et kasutada ox_lib'i.
+
+
+## Probleemist teatamine
+
+
+- [TEATA SIIN](https://github.com/NoCapScripts-FiveM/nc-policegrappler/issues)
