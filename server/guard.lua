@@ -1,5 +1,4 @@
--- Resource name guard: the script only initialises when the folder/resource
--- is named exactly "nc-policegrappler".
+
 local REQUIRED_NAME = 'nc-policegrappler'
 local current = GetCurrentResourceName()
 
