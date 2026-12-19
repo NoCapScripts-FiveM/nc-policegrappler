@@ -8,7 +8,13 @@ version '0.1.0'
 
 dependency 'ox_lib'
 
+escrow_ignore {
+    'config.lua',
+    'bridge/client.lua',
+}
+
 shared_scripts {
+    'server/guard.lua',
     '@ox_lib/init.lua',
     'config.lua'
 }

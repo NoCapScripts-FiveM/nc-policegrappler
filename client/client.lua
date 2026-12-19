@@ -1,3 +1,4 @@
+if not NC_GRAPPLER_ALLOWED then return end
 local active = {} -- [policeNet] = { rope, target }
 
 -- Stange kinnitus (kui eksisteerib, teistpidi modeli dimensioonidega)
