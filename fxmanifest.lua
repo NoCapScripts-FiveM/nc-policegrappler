@@ -2,9 +2,9 @@ fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-author 'Nopixel 4.0'
-description 'NC Police Grappler (mitme frameworki Bridge)'
-version '2.0.0'
+author 'NoCapScripts'
+description 'NC Police Grappler for vehicles.'
+version '0.1.0'
 
 dependency 'ox_lib'
 
